@@ -2,7 +2,7 @@
 * 画面の幅をiPadのものに合わせる。
 
 ### 下記画像を参照のこと
-
+![画面調整の方法](https://github.com/tokyocs/shooting-game/wiki/images/gamescene_adjust.png)
 
 ### `.aspectFill` と `.aspectFit` の違い
 
